@@ -18,7 +18,7 @@ const Index = () => {
       <header className="border-b border-border bg-card/80 backdrop-blur-sm sticky top-0 z-50">
         <div className="flex items-center justify-between px-6 py-3">
           <div className="flex items-center gap-3">
-            <Shield className="h-6 w-6 text-primary" />
+            <Shield className="h-8 w-8 text-primary" />
             <div>
               <h1 className="font-mono text-sm font-bold tracking-widest uppercase text-foreground">
                 Drone Surveillance Control
